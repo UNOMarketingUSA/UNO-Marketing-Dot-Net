@@ -118,7 +118,7 @@
 
   .services h2{font-size:clamp(30px,4vw,44px); max-width:680px; margin-bottom:56px;}
   .service-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:24px;}
-  .flip-card{background:transparent; perspective:1400px; height:420px; cursor:pointer; outline:none;}
+  .flip-card{scroll-margin-top:110px; background:transparent; perspective:1400px; height:420px; cursor:pointer; outline:none;}
   .flip-inner{position:relative; width:100%; height:100%; transition:transform .6s cubic-bezier(.4,.2,.2,1); transform-style:preserve-3d;}
   .flip-card.flipped .flip-inner{transform:rotateY(180deg);}
   .flip-card:focus-visible .flip-inner{outline:2px solid var(--coral); outline-offset:4px;}
@@ -209,7 +209,13 @@
   .foot-form{display:flex; gap:8px; margin-top:8px;}
   .foot-form input{flex:1; padding:11px 14px; border-radius:100px; border:1px solid rgba(255,252,248,0.2); background:transparent; color:var(--warm-white); font-size:13px;}
   .foot-bottom{border-top:1px solid rgba(255,252,248,0.1); padding-top:28px; display:flex; justify-content:space-between; font-size:13px; color:rgba(255,252,248,0.4); flex-wrap:wrap; gap:12px;}
-  @media (max-width:900px){ .foot-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:900px){
+    .foot-grid{grid-template-columns:1fr; text-align:center; gap:40px; max-width:380px; margin-left:auto; margin-right:auto;}
+    .foot-grid > div:first-child{display:flex; flex-direction:column; align-items:center;}
+    .foot-grid > div:first-child p{margin-left:auto; margin-right:auto;}
+    .foot-bottom{flex-direction:column; text-align:center; gap:10px;}
+  }
+  @media (max-width:900px){ }
 
   .reveal{opacity:0; transform:translateY(20px); transition:opacity .6s ease, transform .6s ease;}
   .reveal.in{opacity:1; transform:translateY(0);}
@@ -299,7 +305,7 @@
     <div class="eyebrow">What we do</div>
     <h2>One team. Every channel. One number that matters: return.</h2>
     <div class="service-grid">
-      <div class="flip-card" tabindex="0" role="button" aria-label="Paid Search, flip for our approach">
+      <div class="flip-card" id="service-paid-search" tabindex="0" role="button" aria-label="Paid Search, flip for our approach">
         <div class="flip-inner">
           <div class="flip-front">
             <svg class="icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="18" cy="18" r="12"/><path d="M27 27 L37 37"/></svg>
@@ -315,7 +321,7 @@
           </div>
         </div>
       </div>
-      <div class="flip-card" tabindex="0" role="button" aria-label="Paid Social, flip for our approach">
+      <div class="flip-card" id="service-paid-social" tabindex="0" role="button" aria-label="Paid Social, flip for our approach">
         <div class="flip-inner">
           <div class="flip-front">
             <svg class="icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="14" cy="16" r="6"/><circle cx="30" cy="16" r="6"/><path d="M6 36 C6 26 12 24 14 24 M38 36 C38 26 32 24 30 24"/></svg>
@@ -331,7 +337,7 @@
           </div>
         </div>
       </div>
-      <div class="flip-card" tabindex="0" role="button" aria-label="Programmatic Media, flip for our approach">
+      <div class="flip-card" id="service-programmatic" tabindex="0" role="button" aria-label="Programmatic Media, flip for our approach">
         <div class="flip-inner">
           <div class="flip-front">
             <svg class="icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="6" y="10" width="32" height="20" rx="2"/><path d="M16 36 L28 36 M22 30 L22 36"/></svg>
@@ -347,7 +353,7 @@
           </div>
         </div>
       </div>
-      <div class="flip-card" tabindex="0" role="button" aria-label="AI Media Optimization, flip for our approach">
+      <div class="flip-card" id="service-ai-optimization" tabindex="0" role="button" aria-label="AI Media Optimization, flip for our approach">
         <div class="flip-inner">
           <div class="flip-front">
             <svg class="icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 32 L16 20 L24 26 L36 10"/><circle cx="36" cy="10" r="2.5" fill="currentColor" stroke="none"/></svg>
@@ -363,7 +369,7 @@
           </div>
         </div>
       </div>
-      <div class="flip-card" tabindex="0" role="button" aria-label="Data Intelligence, flip for our approach">
+      <div class="flip-card" id="service-data-intelligence" tabindex="0" role="button" aria-label="Data Intelligence, flip for our approach">
         <div class="flip-inner">
           <div class="flip-front">
             <svg class="icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 34 L8 22 M18 34 L18 14 M28 34 L28 26 M38 34 L38 8"/></svg>
@@ -379,7 +385,7 @@
           </div>
         </div>
       </div>
-      <div class="flip-card" tabindex="0" role="button" aria-label="Content Marketing, flip for our approach">
+      <div class="flip-card" id="service-content-marketing" tabindex="0" role="button" aria-label="Content Marketing, flip for our approach">
         <div class="flip-inner">
           <div class="flip-front">
             <svg class="icon" viewBox="0 0 44 44" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="8" y="8" width="28" height="28" rx="3"/><path d="M14 18 L30 18 M14 24 L26 24 M14 30 L22 30"/></svg>
@@ -560,11 +566,11 @@
       </div>
       <div>
         <h5>Services</h5>
-        <a href="/#services">Paid Search</a><a href="/#services">Paid Social</a><a href="/#services">Programmatic</a><a href="/#services">AI Optimization</a><a href="/#services">Data Intelligence</a><a href="/#services">Content Marketing</a>
+        <a href="/#service-paid-search">Paid Search</a><a href="/#service-paid-social">Paid Social</a><a href="/#service-programmatic">Programmatic</a><a href="/#service-ai-optimization">AI Optimization</a><a href="/#service-data-intelligence">Data Intelligence</a><a href="/#service-content-marketing">Content Marketing</a>
       </div>
       <div>
         <h5>Company</h5>
-        <a href="uno-marketing-about.html">About</a><a href="/#process">Process</a><a href="uno-marketing-about.html">Careers</a><a href="uno-marketing-about.html">Insights</a><a href="uno-marketing-book-assessment.html">Contact</a>
+        <a href="uno-marketing-about.html">About</a><a href="/#process">Process</a><a href="uno-marketing-about.html">Insights</a><a href="uno-marketing-book-assessment.html">Contact</a>
       </div>
         </div>
     <div class="foot-bottom">
@@ -621,6 +627,18 @@ document.querySelectorAll('.flip-card').forEach(function(card){
     if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); toggleFlip(); }
   });
 });
+
+function openServiceFromHash(){
+  var hash = window.location.hash.replace('#','');
+  if(!hash || hash.indexOf('service-') !== 0) return;
+  var card = document.getElementById(hash);
+  if(card && card.classList.contains('flip-card')){
+    card.classList.add('flipped');
+    setTimeout(function(){ card.scrollIntoView({behavior:'smooth', block:'center'}); }, 50);
+  }
+}
+openServiceFromHash();
+window.addEventListener('hashchange', openServiceFromHash);
 </script>
 
 

@@ -208,7 +208,13 @@
   .foot-form{display:flex; gap:8px; margin-top:8px;}
   .foot-form input{flex:1; padding:11px 14px; border-radius:100px; border:1px solid rgba(255,252,248,0.2); background:transparent; color:var(--warm-white); font-size:13px;}
   .foot-bottom{border-top:1px solid rgba(255,252,248,0.1); padding-top:28px; display:flex; justify-content:space-between; font-size:13px; color:rgba(255,252,248,0.4); flex-wrap:wrap; gap:12px;}
-  @media (max-width:900px){ .foot-grid{grid-template-columns:1fr 1fr;} }
+  @media (max-width:900px){
+    .foot-grid{grid-template-columns:1fr; text-align:center; gap:40px; max-width:380px; margin-left:auto; margin-right:auto;}
+    .foot-grid > div:first-child{display:flex; flex-direction:column; align-items:center;}
+    .foot-grid > div:first-child p{margin-left:auto; margin-right:auto;}
+    .foot-bottom{flex-direction:column; text-align:center; gap:10px;}
+  }
+  @media (max-width:900px){ }
 
   .reveal{opacity:0; transform:translateY(20px); transition:opacity .6s ease, transform .6s ease;}
   .reveal.in{opacity:1; transform:translateY(0);}
@@ -374,11 +380,11 @@
       </div>
       <div>
         <h5>Services</h5>
-        <a href="/#services">Paid Search</a><a href="/#services">Paid Social</a><a href="/#services">Programmatic</a><a href="/#services">AI Optimization</a><a href="/#services">Data Intelligence</a><a href="/#services">Content Marketing</a>
+        <a href="/#service-paid-search">Paid Search</a><a href="/#service-paid-social">Paid Social</a><a href="/#service-programmatic">Programmatic</a><a href="/#service-ai-optimization">AI Optimization</a><a href="/#service-data-intelligence">Data Intelligence</a><a href="/#service-content-marketing">Content Marketing</a>
       </div>
       <div>
         <h5>Company</h5>
-        <a href="uno-marketing-about.html">About</a><a href="/#process">Process</a><a href="uno-marketing-about.html">Careers</a><a href="uno-marketing-about.html">Insights</a><a href="uno-marketing-book-assessment.html">Contact</a>
+        <a href="uno-marketing-about.html">About</a><a href="/#process">Process</a><a href="uno-marketing-about.html">Insights</a><a href="uno-marketing-book-assessment.html">Contact</a>
       </div>
         </div>
     <div class="foot-bottom">
