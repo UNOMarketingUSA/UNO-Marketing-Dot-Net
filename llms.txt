@@ -1,0 +1,36 @@
+# UNO Marketing
+
+> UNO Marketing is an AI-driven performance marketing agency. Paid search, paid social, programmatic and data intelligence engineered for profitable growth.
+
+## Main pages
+- [Home](https://www.unomarketing.net/)
+- [About](https://www.unomarketing.net/uno-marketing-about.html)
+- [Book a growth assessment](https://www.unomarketing.net/uno-marketing-book-assessment.html)
+
+## Blog (paid media news, guides and platform tips, published Monday, Wednesday and Friday)
+- [All posts](https://www.unomarketing.net/blog/)
+- [ANA Finds Only 43 Cents Of Each Programmatic Dollar Is Working](https://www.unomarketing.net/blog/ana-programmatic-spend-quality-media-ctv/): The ANA's Q3 benchmark says 43.1% of programmatic spend reached quality media, with connected TV measurement getting worse.
+- [Google CPCs Up 4%, Yet Your Costs Feel Tripled. Why?](https://www.unomarketing.net/blog/google-cpcs-4-percent-costs-tripled/): Alphabet reports a 4% CPC rise while some advertisers say costs tripled. Here is how to tell whether price or position is hurting your account.
+- [Promotion Mode Now Supports Standard Shopping Campaigns](https://www.unomarketing.net/blog/google-promotion-mode-shopping-campaigns-guide/): Google's help page says Promotion Mode works with standard Shopping campaigns. Here are the rules, limits and setup steps for a short sale.
+- [IAB's AI Attribution Blueprint And Your Brand Search Numbers](https://www.unomarketing.net/blog/iab-blueprint-paid-search-ai-attribution/): The IAB's AI-Era Attribution Blueprint says a claim is not credit. Here is what it means for branded search results in Google Ads.
+- [TikTok's New Comment Features And What They Do For Conversion](https://www.unomarketing.net/blog/tiktok-comment-features-conversion-tactics/): TikTok now offers voice replies, comment polls, carousel comments and Keyword Amplifier. Here is how a paid social team can test each one.
+- [Will Your Geo Holdout Test Give a Usable Answer?](https://www.unomarketing.net/blog/geo-holdout-test-readiness-check/): PPC Hero's PMAX holdout case shows how to compare noise to effect before pausing a channel, and when to skip the test.
+- [Lower Meta Ad Costs by Fixing the Landing Page](https://www.unomarketing.net/blog/meta-ads-cost-landing-page-alignment/): A Social Media Examiner tip says Meta's Andromeda rewards ad plus landing page alignment. Here is a four step checklist to act on it.
+- [How to Make AI PPC Audits Actually Useful](https://www.unomarketing.net/blog/ai-ppc-audits-claudit-fixes/): AI PPC audits often miss context and echo Google's advice. Here is how to brief them, rank findings and push back on noise.
+- [Three Rules for Better Google Ads A/B Tests](https://www.unomarketing.net/blog/google-ads-ab-testing-three-rules/): Google's Ads Decoded episode on A/B testing offers three rules on templates, test length and confidence levels for AI Max and Smart Bidding tests.
+- [Demand Gen Drop for Holiday Peak, What Buyers Should Do](https://www.unomarketing.net/blog/demand-gen-drop-holiday-checklist/): Google's November Demand Gen Drop adds product feeds, checkout links, creator boosts and seasonality adjustments for holiday YouTube campaigns.
+- [Brand Traffic Is Inflating Your Google Ads Results](https://www.unomarketing.net/blog/brand-traffic-inflates-google-ads-results/): Two ecommerce audits show how brand searches inflate blended Google Ads CPA and ROAS, and how to split brand from non-brand properly.
+- [Google Ads Adds an Invalid Traffic Overview Card](https://www.unomarketing.net/blog/google-ads-invalid-traffic-overview-card/): Google Ads now shows savings and credits tied to invalid traffic in an Overview Card. Here is what it shows and how advertisers should use it.
+- [How to Judge Performance Max Beyond Conversions](https://www.unomarketing.net/blog/evaluating-performance-max-beyond-conversions/): A practical way to review Performance Max on profit, conversion quality and incrementality instead of conversion volume alone.
+- [Building a Marketing Mix Model With an AI Coding Agent](https://www.unomarketing.net/blog/build-marketing-mix-model-with-ai/): A practical look at building a free, open-source marketing mix model with an AI coding agent, and how to use its results carefully.
+- [B2B SaaS Holiday PPC Plan for January Pipeline](https://www.unomarketing.net/blog/b2b-saas-holiday-ppc-pipeline-plan/): How B2B SaaS teams can run holiday PPC for qualified January pipeline instead of cheap December leads that never answer sales.
+- [A Dynamic Creative Testing Recipe for Meta Ads](https://www.unomarketing.net/blog/meta-dynamic-creative-testing-recipe/): Social Media Examiner shares a Meta ad testing setup using Flexible ads or Dynamic Creative. Here is how we would apply it and what to watch.
+- [PPC Acronyms Worth Getting Right Before Your Next Client Report](https://www.unomarketing.net/blog/ppc-acronyms-explained-for-clients/): A working guide to the PPC acronyms that cause expensive confusion, from ROAS and CPA to CAC and MER, and how to explain them to clients.
+- [Adapting Your Ad Strategy to Changing Search Habits](https://www.unomarketing.net/blog/adapting-ad-strategy-to-ai-search-habits/): Google's Ads Decoded podcast covers how AI Overviews and AI Mode are shifting search behavior. Here is what paid search teams can do now.
+- [Google Expands Ads in AI Mode to 10 More Countries](https://www.unomarketing.net/blog/google-ads-in-ai-mode-expands/): Google is bringing ads in AI Mode to ten new countries and launching multiturn ads in the US. Here is what paid search buyers should check.
+- [How to Start With Microsoft Advertising Without Wasting Budget](https://www.unomarketing.net/blog/microsoft-advertising-getting-started-guide/): A practical plan for adding Microsoft Advertising to a Google Ads account, covering structure, match types, learning periods and unique targeting.
+- [Google Brings Financial Services Verification to the US](https://www.unomarketing.net/blog/google-financial-services-verification-2027/): Google will start Financial Services Verification in the US and Canada in early 2027. Here is what finance advertisers should prepare now.
+- [A Behavioral Science Brief for Paid Social Creative](https://www.unomarketing.net/blog/behavioral-science-for-paid-social-creative/): Turn a Social Media Examiner interview on consumer psychology into a three decision creative brief for Meta and TikTok ads.
+- [Why AI Costs PPC Teams Time Before It Saves Any](https://www.unomarketing.net/blog/ai-learning-curve-for-ppc-teams/): A PPC Hero author says AI does not save time at first. Here is how paid media teams can plan the learning period and avoid risky shortcuts.
+- [Google's Holiday Bidding Episode and How to Use It](https://www.unomarketing.net/blog/google-holiday-bidding-budget-episode/): Google's Ads Decoded episode covers holiday bidding and budgeting tools. Here is what it says, what it leaves out and how to plan around it.
+- [AI Max Rewards Clean Accounts and Punishes Messy Ones](https://www.unomarketing.net/blog/ai-max-guardrails-before-scale/): PPC Hero's AI Max operating framework, read through a media buyer's lens, with the checks that decide whether AI Max helps or wastes spend.
