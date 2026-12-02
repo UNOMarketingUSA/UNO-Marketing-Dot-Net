@@ -9,6 +9,7 @@
 
 ## Blog (paid media news, guides and platform tips, published Monday, Wednesday and Friday)
 - [All posts](https://www.unomarketing.net/blog/)
+- [How To Audit Performance Max Image Extraction Before Dec. 4](https://www.unomarketing.net/blog/pmax-image-extraction-default-audit/): Google turns on landing page image extraction for new Performance Max campaigns on Dec. 4. Here is how to audit and control it.
 - [ANA Finds Only 43 Cents Of Each Programmatic Dollar Is Working](https://www.unomarketing.net/blog/ana-programmatic-spend-quality-media-ctv/): The ANA's Q3 benchmark says 43.1% of programmatic spend reached quality media, with connected TV measurement getting worse.
 - [Google CPCs Up 4%, Yet Your Costs Feel Tripled. Why?](https://www.unomarketing.net/blog/google-cpcs-4-percent-costs-tripled/): Alphabet reports a 4% CPC rise while some advertisers say costs tripled. Here is how to tell whether price or position is hurting your account.
 - [Promotion Mode Now Supports Standard Shopping Campaigns](https://www.unomarketing.net/blog/google-promotion-mode-shopping-campaigns-guide/): Google's help page says Promotion Mode works with standard Shopping campaigns. Here are the rules, limits and setup steps for a short sale.
