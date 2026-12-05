@@ -24,6 +24,7 @@ TOPICS = {
     "amazon-ads": ("Amazon Ads", "Sponsored ads, DSP and retail media: structure, bidding and measurement."),
     "measurement": ("Measurement", "Attribution, incrementality, conversion tracking, privacy and the data behind decisions."),
     "creative": ("Ad Creative", "Testing, fatigue, formats and the creative that moves paid performance."),
+    "company": ("Company", "How UNO Marketing works and what we believe about paid media."),
     "ai-in-ads": ("AI In Ads", "Automated bidding, AI campaign types, generative creative and what to trust."),
 }
 TYPES = {"brief": "Weekly Brief", "guide": "Guide", "tip": "Platform Tip", "field-notes": "Field Notes"}
