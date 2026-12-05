@@ -9,6 +9,7 @@
 
 ## Blog (paid media news, guides and platform tips, published Monday, Wednesday and Friday)
 - [All posts](https://www.unomarketing.net/blog/)
+- [The UNO Marketing Story: We Engineer Profitable Growth](https://www.unomarketing.net/blog/uno-marketing-story-profitable-growth/): Why UNO Marketing exists, how we work, and what we believe about paid media: accountable spend, real outcomes and no vanity metrics.
 - [Exact and Phrase Match Can Now Serve in AI Overviews](https://www.unomarketing.net/blog/exact-phrase-match-ai-overviews-ai-mode/): Google's help page says exact and phrase match can serve in AI Overviews and AI Mode for commercial queries. Here is how to check your own data.
 - [How To Audit Performance Max Image Extraction Before Dec. 4](https://www.unomarketing.net/blog/pmax-image-extraction-default-audit/): Google turns on landing page image extraction for new Performance Max campaigns on Dec. 4. Here is how to audit and control it.
 - [ANA Finds Only 43 Cents Of Each Programmatic Dollar Is Working](https://www.unomarketing.net/blog/ana-programmatic-spend-quality-media-ctv/): The ANA's Q3 benchmark says 43.1% of programmatic spend reached quality media, with connected TV measurement getting worse.
