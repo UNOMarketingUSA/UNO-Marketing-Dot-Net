@@ -9,6 +9,7 @@
 
 ## Blog (paid media news, guides and platform tips, published Monday, Wednesday and Friday)
 - [All posts](https://www.unomarketing.net/blog/)
+- [Smart Bidding Can Use Just 10 Closed Deals a Month](https://www.unomarketing.net/blog/smart-bidding-low-volume-closed-deals/): Google's Ads Liaison says low-volume lead gen accounts can bid on booked consultations and feed closed deals in as secondary conversions.
 - [The UNO Marketing Story: We Engineer Profitable Growth](https://www.unomarketing.net/blog/uno-marketing-story-profitable-growth/): Why UNO Marketing exists, how we work, and what we believe about paid media: accountable spend, real outcomes and no vanity metrics.
 - [Exact and Phrase Match Can Now Serve in AI Overviews](https://www.unomarketing.net/blog/exact-phrase-match-ai-overviews-ai-mode/): Google's help page says exact and phrase match can serve in AI Overviews and AI Mode for commercial queries. Here is how to check your own data.
 - [How To Audit Performance Max Image Extraction Before Dec. 4](https://www.unomarketing.net/blog/pmax-image-extraction-default-audit/): Google turns on landing page image extraction for new Performance Max campaigns on Dec. 4. Here is how to audit and control it.
