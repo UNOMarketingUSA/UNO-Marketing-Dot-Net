@@ -9,6 +9,7 @@
 
 ## Blog (paid media news, guides and platform tips, published Monday, Wednesday and Friday)
 - [All posts](https://www.unomarketing.net/blog/)
+- [Smart Bidding Learning Rules Changed: Stop Over-Tweaking](https://www.unomarketing.net/blog/smart-bidding-learning-status-rules/): Google's Performance Max help page now says Smart Bidding learns continuously, so judge results after two conversion cycles and stop stacking changes.
 - [How to Test ChatGPT Ads Before Year-End Budgets Expire](https://www.unomarketing.net/blog/chatgpt-ads-year-end-test-guide/): OpenAI is offering ad credits through Dec 31. Here is how to run a small, measurable ChatGPT Ads test without letting a discount drive the plan.
 - [Smart Bidding Can Use Just 10 Closed Deals a Month](https://www.unomarketing.net/blog/smart-bidding-low-volume-closed-deals/): Google's Ads Liaison says low-volume lead gen accounts can bid on booked consultations and feed closed deals in as secondary conversions.
 - [The UNO Marketing Story: We Engineer Profitable Growth](https://www.unomarketing.net/blog/uno-marketing-story-profitable-growth/): Why UNO Marketing exists, how we work, and what we believe about paid media: accountable spend, real outcomes and no vanity metrics.
