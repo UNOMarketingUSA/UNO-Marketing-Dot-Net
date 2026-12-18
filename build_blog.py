@@ -162,6 +162,7 @@ def page(title, desc, path, body, schema=None, noindex=False, og_type="website")
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="p:domain_verify" content="463760c11a481c3026e18e9c863aa983"/>
 <title>{e(title)}</title>
 <meta name="description" content="{e(desc)}">
 {robots}<link rel="canonical" href="{e(canon)}">
