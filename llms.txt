@@ -9,6 +9,7 @@
 
 ## Blog (paid media news, guides and platform tips, published Monday, Wednesday and Friday)
 - [All posts](https://www.unomarketing.net/blog/)
+- [Google Ads Search Insights: Read Terms, Ads and Pages Together](https://www.unomarketing.net/blog/google-ads-search-insights-report/): Google Ads is rolling out a Search Insights report that ties search terms to ad assets and landing pages. Here is how to use it first.
 - [AI Max Tracking Fix: Move to Final URL Suffix](https://www.unomarketing.net/blog/ai-max-final-url-suffix-audit-guide/): Google Ads is steering AI Max advertisers from tracking templates to the Final URL suffix. Here is how to audit your campaigns this week.
 - [YouTube Ads Get Direct Checkout Through Google UCP](https://www.unomarketing.net/blog/youtube-ads-ucp-checkout/): Google is bringing UCP checkout to YouTube Ads in the U.S., but conversion reporting for those purchases is not yet spelled out.
 - [Smart Bidding Learning Rules Changed: Stop Over-Tweaking](https://www.unomarketing.net/blog/smart-bidding-learning-status-rules/): Google's Performance Max help page now says Smart Bidding learns continuously, so judge results after two conversion cycles and stop stacking changes.
